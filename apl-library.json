@@ -1,0 +1,20 @@
+{
+  "name": "prefixmaps",
+  "package": "prefixmaps",
+  "version": "1.0.0",
+  "title": "مكتبة prefixmaps — مكتبة prefixmaps للغة APL للغة APL",
+  "description": "مكتبة prefixmaps للغة APL. كلمات عربية للغة APL تلف حزمة prefixmaps.",
+  "entry": "prefixmaps_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prefixmaps"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prefixmaps"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prefixmaps"
+}
